@@ -51,8 +51,8 @@ appending historical reports or copying constants, tokens, and test counts.
 Do not reload retired plans, archived specs, or Git history as routine context.
 Consult history only for a specific historical question.
 
-Use OpenSpec only when explicitly requested. Keep its artifacts scoped and
-temporary; remove completed artifacts after incorporating durable decisions
-into `DESIGN.md`. Do not maintain a parallel product specification, phase
+Keep temporary planning artifacts scoped; remove completed artifacts after
+incorporating durable decisions into `DESIGN.md`. Do not maintain a parallel
+product specification, phase
 roadmap, planning kit, or another master design document. Requested research
 reports are decision inputs, not product authorities or automatic context.
